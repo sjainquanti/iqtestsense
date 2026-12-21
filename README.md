@@ -69,5 +69,20 @@ Fixed report sections required by the challenge:
 
 Plus executive summary, charts, and data-quality flags.
 
+## Temporary cloud hosting (no local tunnel)
+
+The app is on GitHub: https://github.com/sjainquanti/iqtestsense
+
+One-click deploy to Render (runs in their cloud, not on your laptop):
+
+https://render.com/deploy?repo=https://github.com/sjainquanti/iqtestsense
+
+1. Sign in to Render with GitHub  
+2. Confirm the blueprint (`iqtestsense`, free plan, Docker)  
+3. Optionally paste `OPENAI_API_KEY` / `ANTHROPIC_API_KEY`  
+4. Deploy — you get a public `*.onrender.com` URL  
+
+Free instances sleep after ~15 minutes idle and wake on the next request.
+
 ## Project layout
 See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and [docs/SUMMARY.md](docs/SUMMARY.md).
