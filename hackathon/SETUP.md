@@ -43,7 +43,7 @@ Open **http://localhost:8080**.
 ## 4. Generate a report (happy path)
 
 1. Upload `samples/AI Hackathon 2026 Raw Test Data 1.xlsx`
-2. Select experiment **EXP-001** (clean win) or **EXP-004** (data issues)
+2. Select any experiment (**EXP-001** … **EXP-004**)
 3. Optionally paste a short analyst brief
 4. Click **Generate report**
 5. Preview in-page; download **HTML**, **Word**, or **PDF**
@@ -53,14 +53,18 @@ Expected signals:
 | Experiment | Decision |
 |---|---|
 | EXP-001 | `implement` — ship Variant B |
+| EXP-002 | `retest` — inconclusive |
+| EXP-003 | `iterate` — treatment underperforms |
 | EXP-004 | `investigate` — critical data-quality issues |
 
 ## 5. Pre-generated samples (no run required)
 
-If you only want to review outputs:
+If you only want to review outputs, open:
 
-- `hackathon/sample-reports/EXP-001/` — clean significant win  
-- `hackathon/sample-reports/EXP-004/` — messy data / investigate  
+- `hackathon/sample-reports/EXP-001/` — implement  
+- `hackathon/sample-reports/EXP-002/` — retest  
+- `hackathon/sample-reports/EXP-003/` — iterate  
+- `hackathon/sample-reports/EXP-004/` — investigate  
 
 Each folder has `report.html`, `report.pdf`, and `report.docx`.
 

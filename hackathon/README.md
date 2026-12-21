@@ -17,15 +17,16 @@ This folder is the **judge-facing submission pack**. It maps 1:1 to the official
 ## Quick paths for judges
 
 1. **Run it:** follow [SETUP.md](SETUP.md) (Docker recommended, ~one command).
-2. **Read a clean win:** open `sample-reports/EXP-001/report.html`.
-3. **Read a messy-data case:** open `sample-reports/EXP-004/report.html`.
-4. **Understand the agent:** [ARCHITECTURE.md](ARCHITECTURE.md).
-5. **One-pager:** [SUMMARY.md](SUMMARY.md).
-6. **Demo script:** [DEMO.md](DEMO.md).
+2. **Browse samples:** open any `sample-reports/EXP-00x/report.html` (all four experiments).
+3. **Understand the agent:** [ARCHITECTURE.md](ARCHITECTURE.md).
+4. **One-pager:** [SUMMARY.md](SUMMARY.md).
+5. **Demo script:** [DEMO.md](DEMO.md).
 
 ## Experiments used in samples
 
-| Test ID | Why it matters | Expected decision signal |
-|---|---|---|
-| **EXP-001** | Clean, significant conversion win | `implement` (ship Variant B) |
-| **EXP-004** | Data-quality issues in the workbook | `investigate` (do not ship) |
+| Test ID | Name | Why it matters | Decision |
+|---|---|---|---|
+| **EXP-001** | Checkout button redesign | Clean, significant conversion win | `implement` |
+| **EXP-002** | Homepage hero message | Inconclusive / needs more evidence | `retest` |
+| **EXP-003** | Pricing page layout | Significant underperformance vs Control | `iterate` |
+| **EXP-004** | Short sign-up form | Data-quality issues in the workbook | `investigate` |

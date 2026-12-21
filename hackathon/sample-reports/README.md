@@ -1,12 +1,16 @@
 # Sample Reports
 
-Two generated reports from **different experiments** in the same hackathon workbook  
+Generated reports for **all four experiments** in the hackathon workbook  
 (`samples/AI Hackathon 2026 Raw Test Data 1.xlsx`).
 
-| Folder | Experiment | Dataset character | Decision | Formats |
+| Folder | Experiment | Character | Decision | Formats |
 |---|---|---|---|---|
-| [EXP-001/](EXP-001/) | Checkout button redesign | Clean traffic & conversions; significant lift | **implement** | HTML, PDF, Word |
-| [EXP-004/](EXP-004/) | (workbook EXP-004) | Data-quality issues (duplicates / anomalies) | **investigate** | HTML, PDF, Word |
+| [EXP-001/](EXP-001/) | Checkout button redesign | Clean significant win | **implement** | HTML, PDF, Word |
+| [EXP-002/](EXP-002/) | Homepage hero message | Underpowered / inconclusive | **retest** | HTML, PDF, Word |
+| [EXP-003/](EXP-003/) | Pricing page layout | Significant loss vs Control | **iterate** | HTML, PDF, Word |
+| [EXP-004/](EXP-004/) | Short sign-up form | Data-quality issues | **investigate** | HTML, PDF, Word |
+
+Together these cover every recommendation class the agent can emit.
 
 ## How to open
 
@@ -15,11 +19,10 @@ Two generated reports from **different experiments** in the same hackathon workb
 
 ## How to regenerate
 
-From the repo root (with the Python venv installed):
+From the repo root:
 
 ```bash
 python scripts/generate_samples.py
-# then copy samples/outputs/EXP-00x/report.* into these folders
 ```
 
-Or generate live in the UI and download from the report toolbar.
+This writes to `samples/outputs/EXP-00x/` and copies into `hackathon/sample-reports/EXP-00x/`.

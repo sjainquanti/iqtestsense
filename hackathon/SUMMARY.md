@@ -40,7 +40,6 @@ This separation keeps analytics reproducible while still delivering readable sta
 | Item | Where |
 |---|---|
 | Runnable source | Repository root + `hackathon/SETUP.md` |
-| Clean win report | `hackathon/sample-reports/EXP-001/` |
-| Data-issue report | `hackathon/sample-reports/EXP-004/` |
+| All four sample reports | `hackathon/sample-reports/EXP-001` … `EXP-004` |
 | Architecture | `hackathon/ARCHITECTURE.md` |
 | Demo script | `hackathon/DEMO.md` |
