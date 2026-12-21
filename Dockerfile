@@ -42,4 +42,5 @@ COPY samples /app/samples
 RUN mkdir -p /app/data/jobs
 
 EXPOSE 8080
-CMD ["uvicorn", "backend.app.main:app", "--host", "0.0.0.0", "--port", "8080"]
+# Render and similar hosts inject PORT; default to 8080 for local Docker.
+CMD ["sh", "-c", "uvicorn backend.app.main:app --host 0.0.0.0 --port ${PORT:-8080}"]

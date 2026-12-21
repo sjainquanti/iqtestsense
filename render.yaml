@@ -5,6 +5,7 @@ services:
     name: iqtestsense
     runtime: docker
     plan: free
+    branch: feature/hackathon-test-reporting-agent
     healthCheckPath: /api/health
     envVars:
       - key: DATA_DIR
