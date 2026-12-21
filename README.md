@@ -1,6 +1,8 @@
-# Test Reporting Agent
+# iQTestSense
 
-Dockerized AI hackathon solution: upload A/B or multivariate test results (Excel/CSV) plus an optional brief, run deterministic statistical analysis in the background, and view a polished report on the same page — downloadable as **HTML** or **PDF**.
+Dockerized AI hackathon solution: upload A/B or multivariate test results (Excel/CSV) plus an optional brief, run deterministic statistical analysis in the background, and view a polished report on the same page — downloadable as **HTML**, **Word**, or **PDF**.
+
+**Hackathon submission pack:** see [`hackathon/`](hackathon/) (setup, sample reports, architecture, demo script, one-page summary).
 
 ## Quick start (Docker)
 
@@ -16,7 +18,7 @@ Open [http://localhost:8080](http://localhost:8080).
 1. Upload `samples/AI Hackathon 2026 Raw Test Data 1.xlsx`
 2. Pick an experiment (try `EXP-001` clean win, `EXP-004` messy data)
 3. Click **Generate report**
-4. Download HTML/PDF from the report panel
+4. Download HTML / Word / PDF from the report panel
 
 Configure the LLM provider and API key anytime via **Settings** (stored under `data/settings.json`, not committed).
 Paste the same OpenAI or Anthropic key you use elsewhere (Cursor does not expose account API keys to this app automatically). Without a key, the agent still runs end-to-end using a grounded template narrative.
@@ -85,4 +87,6 @@ https://render.com/deploy?repo=https://github.com/sjainquanti/iqtestsense
 Free instances sleep after ~15 minutes idle and wake on the next request.
 
 ## Project layout
-See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and [docs/SUMMARY.md](docs/SUMMARY.md).
+
+- Judge pack: [hackathon/](hackathon/)
+- Also mirrored under [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and [docs/SUMMARY.md](docs/SUMMARY.md)
