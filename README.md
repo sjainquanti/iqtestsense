@@ -2,7 +2,7 @@
 
 Dockerized AI hackathon solution: upload A/B or multivariate test results (Excel/CSV) plus an optional brief, run deterministic statistical analysis in the background, and view a polished report on the same page — downloadable as **HTML**, **Word**, or **PDF**.
 
-**Hackathon submission pack:** see [`hackathon/`](hackathon/) (setup, sample reports, architecture, demo script, one-page summary).
+**Hackathon submission pack (Word docs):** see [`hackathon/`](hackathon/) — start with `Submission-Pack-Index.docx`.
 
 ## Quick start (Docker)
 
@@ -88,5 +88,5 @@ Free instances sleep after ~15 minutes idle and wake on the next request.
 
 ## Project layout
 
-- Judge pack: [hackathon/](hackathon/)
-- Also mirrored under [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and [docs/SUMMARY.md](docs/SUMMARY.md)
+- Judge pack (Word): [hackathon/](hackathon/) — `SETUP.docx`, `ARCHITECTURE.docx`, `SUMMARY.docx`, `DEMO.docx`, sample reports
+- Dev notes also under [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and [docs/SUMMARY.md](docs/SUMMARY.md)
