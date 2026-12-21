@@ -1,0 +1,16 @@
+.env
+data/settings.json
+data/jobs/
+data/*.log
+data/*.sqlite
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+frontend/node_modules/
+frontend/dist/
+*.egg-info/
+.DS_Store
+.idea/
+.vscode/
